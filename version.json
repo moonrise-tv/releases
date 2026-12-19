@@ -1,9 +1,9 @@
 {
-  "versionCode": 76,
+  "versionCode": 77,
   "versionName": "0.1.0",
-  "apk": "https://github.com/moonrise-tv/releases/releases/download/v76/Moonrise-76.apk",
-  "sha256": "3d42a5cb72733d06707636e6a8f6c13578431921d487c344cb69d9027a7f1a88",
-  "size": 4921916,
+  "apk": "https://github.com/moonrise-tv/releases/releases/download/v77/Moonrise-77.apk",
+  "sha256": "7636d7f373f4ac66d782511b6fa5669a5217a222507c60c988205cde1123017b",
+  "size": 4960916,
   "minSupported": 0,
   "rollout": 100,
   "notes": {
@@ -11,6 +11,6 @@
     "en": []
   },
   "manifestUrl": null,
-  "dm": "https://github.com/moonrise-tv/releases/releases/download/v76/Moonrise-76.dm",
-  "dmSha256": "fa951aef5276b08b31e53cdd36aec3930973f01f20eb0dc80d14d590c609131a"
+  "dm": "https://github.com/moonrise-tv/releases/releases/download/v77/Moonrise-77.dm",
+  "dmSha256": "fffb62039160fe7b78c4668c9971f04435c5b7da308d46c6ce1e3575a85291bb"
 }
